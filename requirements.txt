@@ -1,0 +1,7 @@
+qdrant-client
+langchain
+langchain-community
+langchain-groq
+sentence-transformers
+pypdf
+python-dotenv
